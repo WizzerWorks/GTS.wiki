@@ -7,6 +7,8 @@ Some of the tasks will include:
 * Provide a Docker build option
 * Provide a Flatpak build option for Linux
 
-Support should extend beyond Microsoft Windows and include MacOS and Linux. Help will be appreciated to target multiple platforms.
+Support should extend beyond Microsoft Windows and include MacOS and Linux. Help will be required to include multiple platforms not initially targeted here.
 
-After these goals have been met. The tool may be extended to provide additional image processing capabilities.
+After these goals have been met, the tool may be extended to provide additional image processing capabilities and workflow features. But these are lower priorities to simply upgrading the build and deployment infrastructure.
+
+Where applicable, Pull Requests will be offered to the original source code for integration.
